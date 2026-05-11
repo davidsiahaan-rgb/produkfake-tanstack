@@ -1,0 +1,14 @@
+/* @font-face {
+    font-family: 'OpenSans';
+    src: url(../fonts/OpenSans-Regular.ttf) format('truetype');
+} */
+body{
+    font-family: 'OpenSans';
+    background-color: #dfe4ea;
+    color:#4b6584;
+    min-width: 900px;
+}
+a{
+    color:#4b6584;
+    text-decoration: none;
+}
